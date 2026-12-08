@@ -1,0 +1,502 @@
+{
+  "app_title": "LAW BREAKER",
+  "curriculum": "2027年度（令和9年度）大学入試・新課程完全対応",
+  "total_questions": 42,
+  "subjects": {
+    "physics": {
+      "label": "物理（物理基礎・物理）",
+      "stage_count": 12,
+      "stages": [
+        {
+          "stage_id": "phys_01",
+          "area": "力学",
+          "stage_name": "斜方投射と放物運動",
+          "questions": [
+            {
+              "id": "phys_01_q1",
+              "difficulty": "standard",
+              "question": "初速 19.6 m/s、仰角 30° で投げた物体が最高点に達する時間は？（g = 9.8 m/s²）",
+              "choices": ["1.0 s", "1.4 s", "2.0 s", "4.9 s"],
+              "correct_index": 0,
+              "explanation": "鉛直初速度 19.6 sin30° = 9.8 m/s より t = 9.8 / 9.8 = 1.0 s です。"
+            },
+            {
+              "id": "phys_01_q2",
+              "difficulty": "advanced",
+              "question": "同じ高さから水平投射と自由落下を同時に始めたとき、先に着地するのは？",
+              "choices": ["水平投射", "自由落下", "同時", "質量による"],
+              "correct_index": 2,
+              "explanation": "鉛直方向はともに初速度 0、加速度 g の自由落下と同じ運動です。"
+            }
+          ]
+        },
+        {
+          "stage_id": "phys_02",
+          "area": "力学",
+          "stage_name": "剛体のつり合い・モーメント",
+          "questions": [
+            {
+              "id": "phys_02_q1",
+              "difficulty": "standard",
+              "question": "長さ 2.0 m・質量 4.0 kg の一様な棒の左端から 0.5 m を支え、左端に重り m を吊るして水平につり合わせた。m は？",
+              "choices": ["2.0 kg", "4.0 kg", "6.0 kg", "8.0 kg"],
+              "correct_index": 1,
+              "explanation": "重心は中央（支点から右 0.5 m）なので mg × 0.5 = 4.0g × 0.5 より 4.0 kg です。"
+            },
+            {
+              "id": "phys_02_q2",
+              "difficulty": "advanced",
+              "question": "滑らかな鉛直壁と粗い床に立てかけた棒が静止しているとき、床の摩擦力の大きさは？",
+              "choices": ["重力に等しい", "壁の垂直抗力に等しい", "0", "最大静止摩擦力"],
+              "correct_index": 1,
+              "explanation": "水平方向の力のつり合いより、壁の垂直抗力 Nw と摩擦力 f が等しくなります。"
+            }
+          ]
+        },
+        {
+          "stage_id": "phys_03",
+          "area": "力学",
+          "stage_name": "運動量保存則と反発係数",
+          "questions": [
+            {
+              "id": "phys_03_q1",
+              "difficulty": "standard",
+              "question": "質量 2.0 kg・速さ 6.0 m/s の球が静止した 4.0 kg の球に正面衝突して一体となった。衝突後の速さは？",
+              "choices": ["1.0 m/s", "2.0 m/s", "3.0 m/s", "4.0 m/s"],
+              "correct_index": 1,
+              "explanation": "運動量保存 2.0 × 6.0 = (2.0 + 4.0)v より v = 2.0 m/s です。"
+            },
+            {
+              "id": "phys_03_q2",
+              "difficulty": "advanced",
+              "question": "滑らかな床に斜めに入射して跳ね返るとき、床に平行な速度成分はどうなる？",
+              "choices": ["変化しない", "e倍になる", "1/e倍になる", "0になる"],
+              "correct_index": 0,
+              "explanation": "床から水平方向の力積を受けないため、平行成分は保存されます。"
+            }
+          ]
+        },
+        {
+          "stage_id": "phys_04",
+          "area": "力学",
+          "stage_name": "円運動・万有引力・単振動",
+          "questions": [
+            {
+              "id": "phys_04_q1",
+              "difficulty": "standard",
+              "question": "軌道半径 r で速さ v の人工衛星に対し、軌道半径 4r の円軌道を回る衛星の速さは？",
+              "choices": ["v/4", "v/2", "2v", "4v"],
+              "correct_index": 1,
+              "explanation": "v = √(GM/r) より、半径が4倍になると速さは 1/2 倍になります。"
+            },
+            {
+              "id": "phys_04_q2",
+              "difficulty": "advanced",
+              "question": "ばね定数 k のばね2本を並列につないで質量 m を吊るした単振動の周期は？",
+              "choices": ["2π√(m/k)", "2π√(m/2k)", "2π√(2m/k)", "π√(m/k)"],
+              "correct_index": 1,
+              "explanation": "並列の合成ばね定数は K = 2k となるため、周期は 1/√2 倍になります。"
+            }
+          ]
+        },
+        {
+          "stage_id": "phys_05",
+          "area": "熱力学",
+          "stage_name": "気体の状態変化とP-Vサイクル",
+          "questions": [
+            {
+              "id": "phys_05_q1",
+              "difficulty": "standard",
+              "question": "単原子分子理想気体 1.0 mol を定圧で 300 K から 400 K へ加熱したとき外部にする仕事は？",
+              "choices": ["50R", "100R", "150R", "250R"],
+              "correct_index": 1,
+              "explanation": "定圧変化の仕事 W_out = nRΔT = 1.0 × R × 100 = 100R です。"
+            },
+            {
+              "id": "phys_05_q2",
+              "difficulty": "advanced",
+              "question": "P-Vグラフで時計回りに1サイクル回ったとき、正味の吸熱量 Q_net は何に等しい？",
+              "choices": ["0", "最高温度", "サイクルが囲む面積", "内部エネルギー変化"],
+              "correct_index": 2,
+              "explanation": "1周で ΔU = 0 のため、熱力学第一法則より正味の仕事（面積）に等しくなります。"
+            }
+          ]
+        },
+        {
+          "stage_id": "phys_06",
+          "area": "波動",
+          "stage_name": "波の干渉とドップラー効果",
+          "questions": [
+            {
+              "id": "phys_06_q1",
+              "difficulty": "standard",
+              "question": "音速 340 m/s で、振動数 640 Hz の音源が速さ 20 m/s で近づくとき観測者が聞く振動数は？",
+              "choices": ["600 Hz", "660 Hz", "680 Hz", "720 Hz"],
+              "correct_index": 2,
+              "explanation": "f' = {340 / (340 - 20)} × 640 = 680 Hz です。"
+            },
+            {
+              "id": "phys_06_q2",
+              "difficulty": "advanced",
+              "question": "固定端反射と自由端反射のうち、反射時に波の位相が π ずれるのは？",
+              "choices": ["固定端反射のみ", "自由端反射のみ", "両方", "どちらもずれない"],
+              "correct_index": 0,
+              "explanation": "固定端では媒質が動けないため、山と谷が反転して反射します。"
+            }
+          ]
+        },
+        {
+          "stage_id": "phys_07",
+          "area": "波動",
+          "stage_name": "光波：レンズとヤングの干渉実験",
+          "questions": [
+            {
+              "id": "phys_07_q1",
+              "difficulty": "standard",
+              "question": "焦点距離 20 cm の凸レンズの前方 30 cm に物体を置いたとき、実像ができる位置は？",
+              "choices": ["12 cm", "30 cm", "60 cm", "像ができない"],
+              "correct_index": 2,
+              "explanation": "写像公式 1/30 + 1/b = 1/20 より b = 60 cm です。"
+            },
+            {
+              "id": "phys_07_q2",
+              "difficulty": "advanced",
+              "question": "ヤングの実験装置を屈折率 n(>1) の水中に沈めると、明線の間隔はどうなる？",
+              "choices": ["n倍に広がる", "1/n倍に狭くなる", "変わらない", "消える"],
+              "correct_index": 1,
+              "explanation": "水中では波長が λ/n に短くなるため、明線間隔も 1/n 倍になります。"
+            }
+          ]
+        },
+        {
+          "stage_id": "phys_08",
+          "area": "電磁気",
+          "stage_name": "コンデンサー回路パズル",
+          "questions": [
+            {
+              "id": "phys_08_q1",
+              "difficulty": "standard",
+              "question": "電池につないだまま平行板コンデンサーの極板間隔を 2 倍にすると静電エネルギーは？",
+              "choices": ["1/4倍", "1/2倍", "2倍", "4倍"],
+              "correct_index": 1,
+              "explanation": "V一定で C が 1/2 倍になるため、U = (1/2)CV² も 1/2 倍になります。"
+            },
+            {
+              "id": "phys_08_q2",
+              "difficulty": "advanced",
+              "question": "充電後に電池を外してから比誘電率 εr の誘電体を挿入すると極板間電圧は？",
+              "choices": ["εr倍", "1/εr倍", "変わらない", "0になる"],
+              "correct_index": 1,
+              "explanation": "電気量 Q 一定で C が εr 倍になるため、V = Q/C は 1/εr 倍になります。"
+            }
+          ]
+        },
+        {
+          "stage_id": "phys_09",
+          "area": "電磁気",
+          "stage_name": "直流回路とキルヒホッフの法則",
+          "questions": [
+            {
+              "id": "phys_09_q1",
+              "difficulty": "standard",
+              "question": "起電力 12 V・内部抵抗 1.0 Ω の電池に 5.0 Ω の抵抗をつないだときの端子電圧は？",
+              "choices": ["2.0 V", "8.0 V", "10 V", "12 V"],
+              "correct_index": 2,
+              "explanation": "I = 12 / (1.0 + 5.0) = 2.0 A より V = 12 - 1.0 × 2.0 = 10 V です。"
+            },
+            {
+              "id": "phys_09_q2",
+              "difficulty": "advanced",
+              "question": "電位差計で検流計の針が 0 A を指すとき、未知電池の内部抵抗による電圧降下は？",
+              "choices": ["0 Vになる", "起電力と等しい", "半分になる", "無限大になる"],
+              "correct_index": 0,
+              "explanation": "未知電池側に電流が流れないため、内部抵抗の電圧降下 rI が 0 になります。"
+            }
+          ]
+        },
+        {
+          "stage_id": "phys_10",
+          "area": "電磁気",
+          "stage_name": "ローレンツ力と電磁誘導",
+          "questions": [
+            {
+              "id": "phys_10_q1",
+              "difficulty": "standard",
+              "question": "磁束密度 B に垂直に速さ v で入った電子（質量 m、電気量 e）の円運動半径 r は？",
+              "choices": ["eB/(mv)", "mv/(eB)", "mvB/e", "eBm/v"],
+              "correct_index": 1,
+              "explanation": "mv²/r = evB を r について解くと r = mv/(eB) です。"
+            },
+            {
+              "id": "phys_10_q2",
+              "difficulty": "advanced",
+              "question": "磁場中を動く導体棒に生じる誘導起電力が最大になるのは、磁場と速度の角度が何度のとき？",
+              "choices": ["0°", "45°", "90°", "180°"],
+              "correct_index": 2,
+              "explanation": "磁力線を垂直（90°）に横切るとき V = vBl で最大になります。"
+            }
+          ]
+        },
+        {
+          "stage_id": "phys_11",
+          "area": "電磁気",
+          "stage_name": "交流回路とRLC共振",
+          "questions": [
+            {
+              "id": "phys_11_q1",
+              "difficulty": "standard",
+              "question": "実効値 100 V の交流電源の電圧の最大値 V0 は約何 V か？",
+              "choices": ["71 V", "100 V", "141 V", "200 V"],
+              "correct_index": 2,
+              "explanation": "最大値は実効値の √2 倍なので 100 × 1.41 = 141 V です。"
+            },
+            {
+              "id": "phys_11_q2",
+              "difficulty": "advanced",
+              "question": "コイルのみをつないだ交流回路で、電流の位相は電圧に対してどうなる？",
+              "choices": ["同位相", "π/2進む", "π/2遅れる", "πずれる"],
+              "correct_index": 2,
+              "explanation": "コイルは自己誘導で電流の変化を妨げるため、電圧より位相が π/2 遅れます。"
+            }
+          ]
+        },
+        {
+          "stage_id": "phys_12",
+          "area": "原子",
+          "stage_name": "光電効果とボーア模型",
+          "questions": [
+            {
+              "id": "phys_12_q1",
+              "difficulty": "standard",
+              "question": "水素原子で電子が n=3 から n=2 へ遷移するとき、放出される光子のエネルギーは？",
+              "choices": ["E3 + E2", "E3 - E2", "E2 - E3", "E3 / E2"],
+              "correct_index": 1,
+              "explanation": "高い準位から低い準位へ移る際、エネルギー差 E3 - E2 の光子を放出します。"
+            },
+            {
+              "id": "phys_12_q2",
+              "difficulty": "advanced",
+              "question": "原子核反応で質量欠損 Δm が生じたとき、放出されるエネルギー E の式は？",
+              "choices": ["(1/2)Δmc²", "Δmc²", "Δmc", "Δm/c²"],
+              "correct_index": 1,
+              "explanation": "質量とエネルギーの等価性（アインシュタインの関係式）E = Δmc² です。"
+            }
+          ]
+        }
+      ]
+    },
+    "chemistry": {
+      "label": "化学（化学基礎・化学）",
+      "stage_count": 9,
+      "stages": [
+        {
+          "stage_id": "chem_01",
+          "area": "理論",
+          "stage_name": "中和滴定バトル",
+          "questions": [
+            {
+              "id": "chem_01_q1",
+              "difficulty": "standard",
+              "question": "0.10 mol/L のシュウ酸（2価）10 mL を中和する 0.20 mol/L の NaOH の体積は？",
+              "choices": ["5.0 mL", "10 mL", "20 mL", "40 mL"],
+              "correct_index": 1,
+              "explanation": "2 × 0.10 × 10 = 1 × 0.20 × V より V = 10 mL です。"
+            },
+            {
+              "id": "chem_01_q2",
+              "difficulty": "advanced",
+              "question": "弱酸（酢酸）を強塩基（NaOH）で滴定するときに使う適切な指示薬は？",
+              "choices": ["メチルオレンジ", "フェノールフタレイン", "BTBのみ", "指示薬不要"],
+              "correct_index": 1,
+              "explanation": "中和点が塩基性側になるため、塩基性に変色域を持つフェノールフタレインを使います。"
+            }
+          ]
+        },
+        {
+          "stage_id": "chem_02",
+          "area": "理論",
+          "stage_name": "物質量(mol)と結晶格子",
+          "questions": [
+            {
+              "id": "chem_02_q1",
+              "difficulty": "standard",
+              "question": "体心立方格子（Na等）の充填率に最も近い値は？",
+              "choices": ["52%", "68%", "74%", "82%"],
+              "correct_index": 1,
+              "explanation": "体心立方格子の充填率は約 68%（面心・六方最密は 74%）です。"
+            },
+            {
+              "id": "chem_02_q2",
+              "difficulty": "advanced",
+              "question": "0℃・1.013×10⁵ Pa の気体 11.2 L 中に含まれる分子数は約何個？",
+              "choices": ["1.5×10^23", "3.0×10^23", "6.0×10^23", "1.2×10^24"],
+              "correct_index": 1,
+              "explanation": "11.2 / 22.4 = 0.50 mol なので 6.0×10^23 × 0.50 = 3.0×10^23 個です。"
+            }
+          ]
+        },
+        {
+          "stage_id": "chem_03",
+          "area": "理論",
+          "stage_name": "反応エンタルピー(ΔH)とヘスの法則",
+          "questions": [
+            {
+              "id": "chem_03_q1",
+              "difficulty": "standard",
+              "question": "メタンの燃焼エンタルピーが -890 kJ/mol のとき、0.50 mol の完全燃焼での発熱量は？",
+              "choices": ["222.5 kJ", "445 kJ", "890 kJ", "1780 kJ"],
+              "correct_index": 1,
+              "explanation": "1 mol あたり 890 kJ の発熱なので 0.50 mol では 445 kJ です。"
+            },
+            {
+              "id": "chem_03_q2",
+              "difficulty": "advanced",
+              "question": "結合エネルギーの総和を用いて反応エンタルピー ΔH を求める正しい式は？",
+              "choices": ["(反応物の和) - (生成物の和)", "(生成物の和) - (反応物の和)", "両者の和", "両者の積"],
+              "correct_index": 0,
+              "explanation": "結合を切る吸熱（反応物）から結合を作る発熱（生成物）を引いて求めます。"
+            }
+          ]
+        },
+        {
+          "stage_id": "chem_04",
+          "area": "理論",
+          "stage_name": "化学平衡と電池・電気分解",
+          "questions": [
+            {
+              "id": "chem_04_q1",
+              "difficulty": "standard",
+              "question": "鉛蓄電池を放電したとき、負極（Pb）と正極（PbO2）の質量はどう変化する？",
+              "choices": ["負極減・正極増", "ともに減少", "ともに増加", "変化しない"],
+              "correct_index": 2,
+              "explanation": "放電すると両極とも硫酸鉛（PbSO4）に変化し、質量が増加します。"
+            },
+            {
+              "id": "chem_04_q2",
+              "difficulty": "advanced",
+              "question": "0.20 mol の電子が流れる電気分解で、陰極から発生する標準状態の H2 の体積は？",
+              "choices": ["1.12 L", "2.24 L", "4.48 L", "22.4 L"],
+              "correct_index": 1,
+              "explanation": "2H+ + 2e- → H2 より H2 は 0.10 mol = 2.24 L です。"
+            }
+          ]
+        },
+        {
+          "stage_id": "chem_05",
+          "area": "無機",
+          "stage_name": "金属イオン系統分離ミステリー",
+          "questions": [
+            {
+              "id": "chem_05_q1",
+              "difficulty": "standard",
+              "question": "Al3+ と Zn2+ の混合溶液に過剰のアンモニア水を加えたとき、沈殿として残るのは？",
+              "choices": ["Al(OH)3", "Zn(OH)2", "両方沈殿", "両方溶解"],
+              "correct_index": 0,
+              "explanation": "Zn2+ はアンミン錯イオンになり再溶解しますが、Al(OH)3 は溶けません。"
+            },
+            {
+              "id": "chem_05_q2",
+              "difficulty": "advanced",
+              "question": "炎色反応で「青緑色」を示す金属イオンは？",
+              "choices": ["Na+", "K+", "Cu2+", "Ca2+"],
+              "correct_index": 2,
+              "explanation": "銅（Cu2+）は青緑色、Na+ は黄、K+ は赤紫を示します。"
+            }
+          ]
+        },
+        {
+          "stage_id": "chem_06",
+          "area": "無機",
+          "stage_name": "気体の製法と捕集法ラボ",
+          "questions": [
+            {
+              "id": "chem_06_q1",
+              "difficulty": "standard",
+              "question": "アンモニア NH3 の乾燥剤として「使えない」ものはどれか？",
+              "choices": ["ソーダ石灰", "生石灰", "濃硫酸", "水酸化ナトリウム"],
+              "correct_index": 2,
+              "explanation": "NH3 は塩基性気体のため、酸性の濃硫酸や CaCl2 とは反応してしまいます。"
+            },
+            {
+              "id": "chem_06_q2",
+              "difficulty": "advanced",
+              "question": "MnO2 と濃塩酸で Cl2 を発生させるとき、不純物の HCl を除くために最初に通すのは？",
+              "choices": ["水", "濃硫酸", "石灰水", "NaOH水溶液"],
+              "correct_index": 0,
+              "explanation": "まず水に通して水に溶けやすい HCl を吸収させ、次に濃硫酸で乾燥させます。"
+            }
+          ]
+        },
+        {
+          "stage_id": "chem_07",
+          "area": "有機",
+          "stage_name": "有機化合物クラフト＆構造決定",
+          "questions": [
+            {
+              "id": "chem_07_q1",
+              "difficulty": "standard",
+              "question": "C4H10O のアルコールのうち、酸化してもアルデヒドにもケトンにもならないのは？",
+              "choices": ["1-ブタノール", "2-ブタノール", "2-メチル-1-プロパノール", "2-メチル-2-プロパノール"],
+              "correct_index": 3,
+              "explanation": "第三級アルコールは酸化されにくいため、通常の酸化では反応しません。"
+            },
+            {
+              "id": "chem_07_q2",
+              "difficulty": "advanced",
+              "question": "サリチル酸に無水酢酸を反応させて得られる、解熱鎮痛剤として使われる物質は？",
+              "choices": ["サリチル酸メチル", "アセチルサリチル酸", "フェノール", "ニトロベンゼン"],
+              "correct_index": 1,
+              "explanation": "フェノール性ヒドロキシ基がアセチル化されてアセチルサリチル酸になります。"
+            }
+          ]
+        },
+        {
+          "stage_id": "chem_08",
+          "area": "有機",
+          "stage_name": "芳香族化合物の分離フロー",
+          "questions": [
+            {
+              "id": "chem_08_q1",
+              "difficulty": "standard",
+              "question": "アニリン水溶液にさらし粉水溶液を加えたときの呈色は？",
+              "choices": ["青色", "赤紫色", "黄色", "黒色"],
+              "correct_index": 1,
+              "explanation": "アニリンの検出反応（さらし粉で赤紫色、二クロム酸カリウムでアニリンブラック）です。"
+            },
+            {
+              "id": "chem_08_q2",
+              "difficulty": "advanced",
+              "question": "塩化ベンゼンジアゾニウムとナトリウムフェノキシドの反応で生じる色素の色は？",
+              "choices": ["白色", "青色", "赤橙色", "緑色"],
+              "correct_index": 2,
+              "explanation": "ジアゾカップリングにより、赤橙色のアゾ化合物（p-ヒドロキシアゾベンゼン）ができます。"
+            }
+          ]
+        },
+        {
+          "stage_id": "chem_09",
+          "area": "高分子",
+          "stage_name": "合成高分子・天然高分子パズル",
+          "questions": [
+            {
+              "id": "chem_09_q1",
+              "difficulty": "standard",
+              "question": "ナイロン6,6が生成するときに起こる重合反応の種類は？",
+              "choices": ["付加重合", "縮合重合", "開環重合", "共重合のみ"],
+              "correct_index": 1,
+              "explanation": "アジピン酸とヘキサメチレンジアミンから水分子が脱離する縮合重合です。"
+            },
+            {
+              "id": "chem_09_q2",
+              "difficulty": "advanced",
+              "question": "アミロース（デンプン）は濃青紫色、グリコーゲンは赤褐色を示す検出反応は？",
+              "choices": ["ビウレット反応", "ニンヒドリン反応", "ヨウ素デンプン反応", "キサントプロテイン反応"],
+              "correct_index": 2,
+              "explanation": "多糖類のらせん構造にヨウ素分子が入り込むことで呈色します。"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
